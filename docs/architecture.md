@@ -28,7 +28,7 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 ## Implementation decisions
 
-- Presentation tier decision: Implement route components in `octofit-tracker/frontend/src/components` and use the shared `src/api/client.ts` fetch helper. Keep loading, empty, success, and API error states accessible and route-specific.
+- Presentation tier decision: Implement route components in `octofit-tracker/frontend/src/components` and use the shared `src/api/client.ts` fetch helper. Keep loading, empty, success, and API error states accessible and route-specific. 
 - Logic tier decision: Keep Express routes thin and place validation and capability behavior in explicit functions in `octofit-tracker/backend/src/services/octofitService.ts`.
 - Data tier decision: Define required fields and relationships with Mongoose schemas, and use the shared database configuration for connections. Seed stable demo records with upserts without clearing existing application data.
 - Activity tracking approach: Validate object IDs and existing references before creating an activity, store the submitted user, team, type, and minutes, and compute `points` from minutes. Reject missing or malformed input with a 4xx response.
